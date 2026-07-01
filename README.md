@@ -1,31 +1,103 @@
-📌 E-Attendance System
+# Atmos – AI-Powered Face Recognition Attendance System
 
-📖 Overview
+An AI-powered attendance management system that automates attendance tracking using facial recognition and liveness detection techniques. The system enables secure, real-time attendance marking through face recognition while preventing spoofing attacks using blink-based liveness detection.
 
-The E-Attendance System is a digital solution designed to manage and track attendance efficiently. It replaces traditional manual attendance methods with an automated system, ensuring accuracy, transparency, and ease of use.
+> **Note:** This project was developed collaboratively as part of a team project. My primary role was in **System Design, Integration, and Testing**, contributing to the overall architecture, workflow design, module integration, and system validation.
 
-This project is ideal for educational institutions and organizations to maintain attendance records in a structured and accessible way.
+---
 
-🚀 Features
+## Overview
 
-✅ User Authentication (Login/Signup)
+Atmos is a web-based attendance management system that leverages Artificial Intelligence and Computer Vision technologies to automate attendance tracking. The system uses facial recognition for identity verification and MediaPipe-based liveness detection to enhance security and prevent spoofing attacks.
 
-✅ Add, Update, Delete Student Records
+---
 
-✅ Mark Attendance (Present/Absent)
+## Features
 
-✅ View Attendance Reports
+- 🔐 User Authentication and Session Management
+- 👤 AI-Based Face Recognition using ArcFace (ResNet-50)
+- 👁️ Blink-Based Liveness Detection using MediaPipe Face Mesh
+- 📸 Real-Time Face Verification
+- 📊 Automated Attendance Management
+- 💾 SQLite Database Integration
+- 🌐 Responsive Web Interface
+- ⚡ Real-Time Attendance Processing
+- 🛡️ Anti-Spoofing Security Mechanism
 
-✅ Date-wise Attendance Tracking
+---
 
-✅ Simple and User-Friendly Interface
+## Technology Stack
 
-🛠️ Technologies Used
+### Backend
+- Python
+- Django
 
-Frontend: HTML, CSS, JavaScript
+### AI & Computer Vision
+- ArcFace (ResNet-50)
+- OpenCV
+- MediaPipe Face Mesh
+- NumPy
 
-Backend: (Add your backend here, e.g., PHP / Node.js / Java)
+### Database
+- SQLite
 
-Database: (e.g., MySQL / MongoDB)
+### Frontend
+- HTML
+- CSS
+- JavaScript
 
-Version Control: Git & GitHub
+---
+
+## System Workflow
+
+1. User accesses the attendance portal.
+2. Camera captures real-time video frames.
+3. OpenCV detects the user's face.
+4. MediaPipe Face Mesh performs blink-based liveness detection.
+5. ArcFace generates a 512-dimensional facial embedding.
+6. Cosine similarity matching verifies user identity.
+7. Attendance is recorded in the SQLite database.
+8. Attendance records are displayed through the web interface.
+
+---
+
+## My Contributions
+
+As part of this collaborative team project, my primary responsibilities included:
+
+- Designed the overall system architecture and workflow of the the attendance management system.
+- Planned and integrated the end-to-end face recognition pipeline.
+- Contributed to the integration of ArcFace-based face recognition and MediaPipe-based liveness detection modules.
+- Assisted in attendance management workflow design, system testing, and feature integration.
+- Coordinated system components to enable real-time attendance processing.
+
+---
+
+## Contributors
+
+- **Navneet Kumar** – System Design, Integration, and Testing
+- **Komal Kumari**
+- **Govind Singh Tanwar**
+- **Sachin Gupta**
+
+---
+
+## Future Improvements
+
+- Cloud database integration
+- Advanced anti-spoofing mechanisms
+- GPU acceleration for faster processing
+- Multi-face attendance support
+- Cloud deployment and scalability enhancements
+
+---
+
+## Project Status
+
+✅ Completed Academic Team Project
+
+---
+
+## License
+
+This project was developed as an academic collaborative project for educational and research purposes.
