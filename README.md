@@ -76,9 +76,9 @@ As part of this collaborative team project, my primary responsibilities included
 ## Contributors
 
 - **Navneet Kumar** – System Design, Integration, and Testing
-- **Komal Kumari**
-- **Govind Singh Tanwar**
-- **Sachin Gupta**
+- **Komal Kumari** – Frontend Development, UI Design, and Documentation
+- **Sachin Gupta** – Face Recognition Module, Liveness Detection, and Feature Integration
+- **Govind Singh Tanwar** – Backend Development, Authentication, and Database Management
 
 ---
 
